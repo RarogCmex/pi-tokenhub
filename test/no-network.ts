@@ -35,3 +35,15 @@ const blocked = (input: unknown): never => {
 };
 
 globalThis.fetch = blocked as unknown as typeof fetch;
+
+// Ambient-switch isolation. The provider must honour TOKENHUB_REGION,
+// TOKENHUB_BASE_URL and TOKENHUB_CNY_PER_USD at runtime, so the default
+// arguments of cnPerUsd()/resolveBaseUrl() keep reading process.env — which
+// means a developer who exports one of them cannot run the suite (buildModels'
+// `rate` default would pick up the shell value and the cost assertions fail).
+// Cleared before any source module is imported. Keep in sync with the
+// *_ENV_VAR constants in models.ts; spelled out because a preload must not
+// import the tree it is isolating.
+for (const name of ["TOKENHUB_REGION", "TOKENHUB_BASE_URL", "TOKENHUB_CNY_PER_USD"]) {
+  delete process.env[name];
+}
