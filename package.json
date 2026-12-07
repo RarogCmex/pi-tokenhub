@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-tokenhub",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tencent TokenHub (大模型服务平台) provider for pi — CN/SG region switch, 33-model live-verified chat catalog, CNY-derived USD pricing, reasoning_effort thinking control, /login with zero-inference key validation, and a readable overflow/auth/quota error layer.",
   "type": "module",
   "license": "MIT",
