@@ -20,8 +20,8 @@ gateway disagreed, the gateway won and the disagreement is recorded.
 ## Install / use
 
 ```
-pi install /path/to/pi-tokenhub          # or git:/npm: once published
-# or one-shot:  pi -e /path/to/pi-tokenhub/index.ts
+pi install git:github.com/RarogCmex/pi-tokenhub@main
+# or one-shot:  pi -e ./index.ts
 /login tokenhub                          # or export TOKENHUB_API_KEY=sk-...
 pi --provider tokenhub --model tokenhub/hy3 -p "hello"
 ```
@@ -238,7 +238,7 @@ and after.
 ### Real-pi pass (2026-11-26, pi 1.6.1, scratch HOME)
 
 ```
-pi install git:github.com/RarogCmex/pi-tokenhub@main   # installed
+pi install git:github.com/RarogCmex/pi-tokenhub@main                # installed
 TOKENHUB_API_KEY=$KEY1 pi --list-models                              # 33 tokenhub models,
                                                                       # windows/caps/reasoning/vision as in the table
 TOKENHUB_API_KEY=sk-dead…-not-real pi --model tokenhub/hy3 -p "say ok"

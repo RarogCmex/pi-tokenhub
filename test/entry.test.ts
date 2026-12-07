@@ -40,8 +40,8 @@ function run(handlers: Map<string, Handler[]>, event: string, payload: any, cont
   return result;
 }
 
-const AUTH_401 = '401: {"error":{"type":"authentication_error","code":"401002","message":"The API Key does not exist or signature verification failed.","request_id":"ba8b01b2"}}';
-const QUOTA_402 = '402: {"error":{"type":"permission_error","code":"401008","message":"The free trial quota for the service has been exhausted and postpaid billing is not enabled.","request_id":"e974c7d2"}}';
+const AUTH_401 = '401: {"error":{"type":"authentication_error","code":"401002","message":"The API Key does not exist or signature verification failed.","request_id":"00000031"}}';
+const QUOTA_402 = '402: {"error":{"type":"permission_error","code":"401008","message":"The free trial quota for the service has been exhausted and postpaid billing is not enabled.","request_id":"00000032"}}';
 const OVERFLOW_400 = '400: {"error":{"type":"invalid_request_error","code":"400003","message":"The input is too long."}}';
 
 describe("extension wiring", () => {
